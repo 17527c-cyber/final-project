@@ -1,0 +1,342 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #faf6f1;
+    color: #7a4a26;
+    line-height: 1.7;
+}
+
+body.dark-mode {
+    background-color: #111;
+    color: #eaeaea;
+}
+
+body.dark-mode main {
+    background-color: #1a1a1a;
+}
+
+body.dark-mode footer,
+body.dark-mode nav {
+    background-color: #262626;
+}
+
+body.dark-mode nav a {
+    color: #fff;
+}
+
+body.dark-mode .card,
+body.dark-mode .insight-card {
+    background-color: #2b2b2b;
+}
+
+body.dark-mode h2 {
+    color: #e6c3a8;
+}
+
+.dark-mode-switch-container {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 200;
+}
+
+.switch {
+    width: 44px;
+    height: 24px;
+    position: relative;
+    display: inline-block;
+}
+
+.switch input {
+    opacity: 0;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background-color: #bbb;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.slider:before {
+    content: "";
+    position: absolute;
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+input:checked + .slider {
+    background-color: #b28d6f;
+}
+
+input:checked + .slider:before {
+    transform: translateX(20px);
+}
+
+header {
+    background: linear-gradient(
+        rgba(210,180,155,0.75),
+        rgba(180,140,100,0.75)
+    ),
+    url('https://source.unsplash.com/1600x900/?journal,writing') center/cover no-repeat;
+    height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.btn {
+    background-color: #a9805e;
+    display: inline-block;
+    margin: 6px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav {
+    background-color: #b28d6f;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: white;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+main {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.1);
+}
+
+.section-block {
+    margin-bottom: 60px;
+}
+
+h2 {
+    color: #b28d6f;
+    border-left: 4px solid #d6b79f;
+    padding-left: 12px;
+    font-weight: 600;
+}
+
+.supplies, .insights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px,1fr));
+    gap: 25px;
+}
+
+.card, .insight-card {
+    background: #faf8f5;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.pop:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+footer {
+    background-color: #b28d6f;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.top-btn {
+    background: white;
+    color: #b28d6f;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.top-btn:hover {
+    background: #f0e3d6;
+}
+
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1.2s forwards ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+#prompt-box {
+    margin-top: 16px;
+    padding: 14px 18px;
+    max-width: 600px;
+    border-left: 3px solid #b28d6f;
+    background: rgba(0, 0, 0, 0.03);
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+body.dark-mode #prompt-box {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+#prompt-box.show {
+    opacity: 1;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.fade-in.appear {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+nav a.active {
+        font-weight: 600
+    }
+
+.clicked {
+    transform: scale(0.97);
+}
+section:last-of-type .btn {
+    padding: 12px 24px;
+    border-radius: 30px;
+    background-color: #a9805e;
+    color: white;
+}
+.game-container input {
+    display: none;
+}
+
+.game-option {
+    display: inline-block;
+    margin: 6px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background-color: #d6b79f;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.game-option:hover {
+    background-color: #b28d6f;
+}
+
+input:checked + .game-option {
+    background-color: #7a4a26;
+}
+
+.reflection-box {
+    margin-top: 25px;
+    min-height: 60px;
+}
+
+#joy:checked ~ .reflection-box .joy-career {
+    display: block;
+}
+
+#stress:checked ~ .reflection-box .stress-relationships {
+    display: block;
+}
+
+#hope:checked ~ .reflection-box .hope-growth {
+    display: block;
+}
+
+#doubt:checked ~ .reflection-box .doubt-future {
+    display: block;
+}
+
+.result {
+    display: none;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 16px;
+    border-left: 3px solid #b28d6f;
+    background: rgba(0,0,0,0.04);
+}
+
+#joy:checked ~ #career:checked ~ .reflection-box .joy-career,
+#joy:checked ~ #relationships:checked ~ .reflection-box .joy-relationships,
+#joy:checked ~ #growth:checked ~ .reflection-box .joy-growth,
+#joy:checked ~ #future:checked ~ .reflection-box .joy-future,
+
+#stress:checked ~ #career:checked ~ .reflection-box .stress-career,
+#stress:checked ~ #relationships:checked ~ .reflection-box .stress-relationships,
+#stress:checked ~ #growth:checked ~ .reflection-box .stress-growth,
+#stress:checked ~ #future:checked ~ .reflection-box .stress-future,
+
+#hope:checked ~ #career:checked ~ .reflection-box .hope-career,
+#hope:checked ~ #relationships:checked ~ .reflection-box .hope-relationships,
+#hope:checked ~ #growth:checked ~ .reflection-box .hope-growth,
+#hope:checked ~ #future:checked ~ .reflection-box .hope-future,
+
+#doubt:checked ~ #career:checked ~ .reflection-box .doubt-career,
+#doubt:checked ~ #relationships:checked ~ .reflection-box .doubt-relationships,
+#doubt:checked ~ #growth:checked ~ .reflection-box .doubt-growth,
+#doubt:checked ~ #future:checked ~ .reflection-box .doubt-future {
+    display: block;
+}

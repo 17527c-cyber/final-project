@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journaling Insights & Benefits</title>
+    <link rel="stylesheet" href="journalingstyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+
+<div class="dark-mode-switch-container">
+    <label class="switch">
+        <input type="checkbox" class="dark-mode-toggle" onclick="toggleDarkMode()">
+        <span class="slider"></span>
+    </label>
+</div>
+
+<header id="top">
+    <div class="header-content">
+        <h1>Journaling: Reflect, Create, Grow</h1>
+        <p class="tagline">A professional approach to capturing thoughts, setting goals, and boosting productivity.</p>
+        <a href="#about" class="btn">Explore Insights ↓</a>
+    </div>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="#about">About</a>
+    <a href="#why">Why?</a>
+    <a href="#exp">Experiences</a>
+    <a href="#types">Types</a>
+    <a href="#digital">Digital vs Paper</a>
+    <a href="#supplies">Supplies</a>
+    <a href="#insights">Insights</a>
+</nav>
+
+<main>
+
+    <section id="about" class="fade-in section-block">
+        <h2>About Journaling</h2>
+        <p>
+            Journaling is a structured way to capture thoughts, emotions, and experiences. It supports reflection,
+            planning, and creative expression, transforming daily notes into meaningful insights.
+        </p>
+    </section>
+
+    <section id="why" class="fade-in section-block">
+        <h2>Why Journaling Matters</h2>
+        <p>
+            Beyond writing, journaling fosters mental clarity, emotional intelligence, and a focused mindset.
+            It’s a tool that connects reflection with actionable outcomes.
+        </p>
+    </section>
+
+    <section id="exp" class="fade-in section-block">
+        <h2>My Experiences</h2>
+        <p>
+            Reading has always been a deeply personal refuge for me, a quiet space where stories feel lived rather than read.
+            I remember lingering over <em>Pride and Prejudice</em>, smiling at its subtle wit while recognizing familiar human flaws.
+            <em>Crime and Punishment</em> pulled me into long, heavy evenings of reflection, making silence feel meaningful.
+            Alongside these classics, novels like <em>The Shadow of the Wind</em> and <em>Stoner</em> created intimate worlds
+            where I felt like a quiet observer. Each book left behind small scenes—moments of stillness and clarity—that
+            continue to shape how I think and understand the world.
+        </p>
+    </section>
+
+    <section id="types" class="fade-in section-block">
+        <h2>Types of Journaling</h2>
+        <p>
+            There are many journaling styles—daily logs, creative journals, reflection journals, productivity journals,
+            and gratitude journals—each serving a different purpose.
+        </p>
+    </section>
+
+    <section id="digital" class="fade-in section-block">
+        <h2>Digital vs Paper Journals</h2>
+        <p>
+            Digital journals offer convenience, searchability, and multimedia integration.
+            Paper journals provide tactile satisfaction, fewer distractions, and a deeper creative flow.
+        </p>
+    </section>
+
+    <section id="supplies" class="fade-in section-block">
+        <h2>Recommended Supplies</h2>
+        <div class="supplies">
+            <div class="card pop">
+                <img src="leather journal.jpg" alt="Leather Journal">
+                <h3>Leather Journal</h3>
+                <p>
+                    A premium leather journal designed for daily reflections, notes, or sketches.
+                    Durable, elegant, and timeless.
+                </p>
+            </div>
+
+            <div class="card pop">
+                <img src="fountain pen.jpg" alt="Fountain Pen">
+                <h3>Fountain Pen</h3>
+                <p>
+                    A smooth, precise writing experience. Comfortable to hold and eco-friendly with refillable ink.
+                </p>
+            </div>
+
+            <div class="card pop">
+                <img src="stationery.jpg" alt="Stationery">
+                <h3>Stationery & Accessories</h3>
+                <p>
+                    Enhance your journaling with organization tools and creative accessories.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="insights" class="fade-in section-block">
+        <h2>Journaling Benefits & Insights</h2>
+        <div class="insights">
+            <div class="insight-card pop">
+                <h3>Enhanced Productivity</h3>
+                <p>Structured journaling helps prioritize tasks and track progress.</p>
+            </div>
+
+            <div class="insight-card pop">
+                <h3>Mental Clarity</h3>
+                <p>Reflection reduces mental clutter and improves focus.</p>
+            </div>
+
+            <div class="insight-card pop">
+                <h3>Emotional Intelligence</h3>
+                <p>Tracking emotions boosts self-awareness and empathy.</p>
+            </div>
+
+            <div class="insight-card pop">
+                <h3>Goal Achievement</h3>
+                <p>Journaling provides a roadmap for setting and achieving goals.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <button class="btn" onclick="generatePrompt()">Generate a Journaling Prompt</button>
+        <div id="prompt-box"></div>
+    </section>
+    <section id="minigame" class="fade-in section-block">
+        <h2>Creative Mini-Game: Reflection Path</h2>
+        <p>Select one emotion and one focus to reveal your journaling prompt.</p>
+    
+        <div class="game-container">
+    
+            <h3>Step 1: Choose an Emotion</h3>
+    
+            <input type="radio" id="joy" name="emotion">
+            <label for="joy" class="game-option">Joy</label>
+    
+            <input type="radio" id="stress" name="emotion">
+            <label for="stress" class="game-option">Stress</label>
+    
+            <input type="radio" id="hope" name="emotion">
+            <label for="hope" class="game-option">Hope</label>
+    
+            <input type="radio" id="doubt" name="emotion">
+            <label for="doubt" class="game-option">Doubt</label>
+    
+            <br><br>
+
+            <h3>Step 2: Choose a Focus</h3>
+    
+            <input type="radio" id="career" name="focus">
+            <label for="career" class="game-option">Career</label>
+    
+            <input type="radio" id="relationships" name="focus">
+            <label for="relationships" class="game-option">Relationships</label>
+    
+            <input type="radio" id="growth" name="focus">
+            <label for="growth" class="game-option">Personal Growth</label>
+    
+            <input type="radio" id="future" name="focus">
+            <label for="future" class="game-option">Future</label>
+    
+            <div class="reflection-box">
+
+                <p class="result joy-career">How does joy influence your ambition? What would success look like if it stayed joyful?</p>
+                <p class="result joy-relationships">How does your joy show up in your relationships? Who amplifies it?</p>
+                <p class="result joy-growth">What personal habit or mindset is currently bringing you joy as you grow?</p>
+                <p class="result joy-future">If joy guided your future decisions, what would you choose?</p>
+                
+                <p class="result stress-career">What part of your career is creating stress — pressure, expectation, or comparison?</p>
+                <p class="result stress-relationships">Are you carrying emotional weight in relationships that isn’t yours?</p>
+                <p class="result stress-growth">Is your stress coming from growth, or from resisting change?</p>
+                <p class="result stress-future">What uncertainty about the future is fueling your stress?</p>
+                
+                <p class="result hope-career">What possibility in your career quietly gives you hope?</p>
+                <p class="result hope-relationships">Where do you see potential for deeper connection?</p>
+                <p class="result hope-growth">What version of yourself are you slowly becoming?</p>
+                <p class="result hope-future">What future outcome are you secretly hoping for?</p>
+                
+                <p class="result doubt-career">What insecurity is influencing your professional decisions?</p>
+                <p class="result doubt-relationships">What fear is shaping how you connect with others?</p>
+                <p class="result doubt-growth">What belief is slowing your personal progress?</p>
+                <p class="result doubt-future">What fear shapes your vision of the future?</p>
+                
+                </div>
+                
+    
+        </div>
+    </section>
+    
+
+</main>
+
+<footer>
+    <p>© 2025 My Journaling Space | Designed with love in VS Code</p>
+    <a href="#top" class="top-btn">Back to Top ↑</a>
+</footer>
+
+<script>
+    function toggleDarkMode() {
+        document.body.classList.toggle("dark-mode");
+        localStorage.setItem(
+            "theme",
+            document.body.classList.contains("dark-mode") ? "dark" : "light"
+        );
+    }
+
+    window.onload = () => {
+        if (localStorage.getItem("theme") === "dark") {
+            document.body.classList.add("dark-mode");
+            document.querySelector(".dark-mode-toggle").checked = true;
+        }
+    };
+
+    const faders = document.querySelectorAll(".fade-in");
+
+    const appearOnScroll = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("appear");
+                appearOnScroll.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    faders.forEach(fader => appearOnScroll.observe(fader));
+
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll("nav a");
+
+    window.addEventListener("scroll", () => {
+        let current = "";
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 120;
+            if (pageYOffset >= sectionTop) {
+                current = section.getAttribute("id");
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove("active");
+            if (link.getAttribute("href") === "#" + current) {
+                link.classList.add("active");
+            }
+        });
+    });
+
+    document.querySelectorAll(".card, .insight-card").forEach(card => {
+        card.addEventListener("click", () => {
+            card.classList.add("clicked");
+            setTimeout(() => card.classList.remove("clicked"), 200);
+        });
+    });
+
+    const tagline = document.querySelector(".tagline");
+    const text = tagline.textContent;
+    let index = 0;
+    tagline.textContent = "";
+
+    function typeEffect() {
+        if (index < text.length) {
+            tagline.textContent += text.charAt(index);
+            index++;
+            setTimeout(typeEffect, 40);
+        }
+    }
+    window.addEventListener("load", typeEffect);
+
+    const progressBar = document.getElementById("progress-bar");
+    progressBar.style.position = "fixed";
+    progressBar.style.top = "0";
+    progressBar.style.left = "0";
+    progressBar.style.height = "4px";
+    progressBar.style.backgroundColor = "white";
+    progressBar.style.zIndex = "9999";
+
+    window.addEventListener("scroll", () => {
+        const scrollTop = document.documentElement.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        progressBar.style.width = (scrollTop / height) * 100 + "%";
+    });
+
+    const prompts = [
+        "What emotion dominated your day and why?",
+        "Write about a small moment you usually overlook.",
+        "What are you avoiding right now?",
+        "Describe today as if it were a novel scene.",
+        "What thought keeps returning lately?"
+    ];
+
+    function generatePrompt() {
+        const box = document.getElementById("prompt-box");
+        box.textContent = prompts[Math.floor(Math.random() * prompts.length)];
+        box.classList.add("show");
+    }
+</script>
+
+</body>
+</html>
